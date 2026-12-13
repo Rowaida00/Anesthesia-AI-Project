@@ -1,0 +1,91 @@
+﻿cart_id,cart_date,customer_id,product_name,cart_value_sar,abandon_reason,recovered,priority,message,action,status
+CART0152,2026-01-10,C0254,Crystal Blue,507,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0137,2026-05-13,C0236,Crystal Blue,507,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0016,2026-02-11,C0127,Olive Green,477,Changed mind,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0100,2026-09-05,C0185,Olive Green,477,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0018,2026-07-07,C0240,Olive Green,477,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0040,2026-03-09,C0201,Misty Gray,417,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0057,2026-09-30,C0059,Misty Gray,417,Unexpected checkout,No,High,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0026,2026-04-03,C0220,Misty Gray,417,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0139,2026-03-05,C0007,Misty Gray,417,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0005,2026-11-12,C0084,Pure Hazel,387,Changed mind,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0054,2026-02-23,C0195,Pure Hazel,387,Changed mind,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0063,2026-07-31,C0090,Pure Hazel,387,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0097,2026-08-05,C0256,Pure Hazel,387,Changed mind,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0147,2026-09-16,C0115,Pure Hazel,387,Unexpected checkout,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0093,2026-08-31,C0068,Honey Brown,357,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0105,2026-11-12,C0208,Honey Brown,357,Unexpected checkout,No,High,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0109,2026-08-09,C0239,Crystal Blue,338,Payment issue,No,High,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0035,2026-02-04,C0148,Crystal Blue,338,Payment issue,No,High,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0050,2026-09-10,C0122,Crystal Blue,338,Changed mind,No,High,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0039,2026-04-05,C0023,Soft Black,327,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0136,2026-03-26,C0041,Soft Black,327,Payment issue,No,High,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0167,2026-01-25,C0142,Soft Black,327,Payment issue,No,High,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0123,2026-12-10,C0215,Olive Green,318,Unexpected checkout,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0078,2026-06-28,C0217,Olive Green,318,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0030,2026-05-08,C0242,Olive Green,318,Payment issue,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0011,2026-08-18,C0063,Olive Green,318,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0134,2026-05-08,C0207,Olive Green,318,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0158,2026-01-24,C0239,Olive Green,318,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0178,2026-07-21,C0172,Misty Gray,278,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0056,2026-07-08,C0175,Misty Gray,278,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0032,2026-05-04,C0198,Misty Gray,278,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0135,2026-09-19,C0213,Pure Hazel,258,Changed mind,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0088,2026-06-30,C0195,Pure Hazel,258,Unexpected checkout,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0171,2026-02-19,C0230,Pure Hazel,258,Payment issue,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0071,2026-03-08,C0013,Pure Hazel,258,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0072,2026-05-23,C0089,Honey Brown,238,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0164,2026-11-08,C0189,Honey Brown,238,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0155,2026-03-12,C0096,Honey Brown,238,Payment issue,No,High,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0029,2026-03-15,C0224,Honey Brown,238,Changed mind,No,High,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0041,2026-05-30,C0211,Soft Black,218,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0091,2026-02-21,C0258,Soft Black,218,Browsing,No,High,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0174,2026-02-06,C0186,Soft Black,218,Shipping cost,No,High,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0028,2026-04-29,C0259,Crystal Blue,169,Unexpected checkout,No,Standard,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0122,2026-05-19,C0091,Crystal Blue,169,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0172,2026-04-16,C0117,Crystal Blue,169,Unexpected checkout,No,Standard,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0179,2026-08-20,C0086,Crystal Blue,169,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Crystal Blue لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0080,2026-04-06,C0231,Olive Green,159,Browsing,No,Standard,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0085,2026-06-15,C0094,Olive Green,159,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0112,2026-04-05,C0011,Olive Green,159,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0113,2026-01-02,C0177,Olive Green,159,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0092,2026-07-23,C0238,Olive Green,159,Unexpected checkout,No,Standard,مرحباً بك في Anesthesia! اختيارك Olive Green لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0042,2026-10-13,C0184,Misty Gray,139,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0019,2026-01-09,C0067,Misty Gray,139,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0010,2026-08-04,C0253,Misty Gray,139,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0033,2026-10-22,C0018,Misty Gray,139,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0180,2026-07-05,C0111,Misty Gray,139,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0159,2026-10-07,C0063,Misty Gray,139,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0048,2026-08-28,C0138,Misty Gray,139,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0168,2026-10-31,C0245,Misty Gray,139,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0120,2026-07-03,C0252,Misty Gray,139,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0117,2026-04-08,C0260,Misty Gray,139,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0161,2026-03-18,C0013,Misty Gray,139,Unexpected checkout,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0060,2026-10-10,C0177,Misty Gray,139,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0165,2026-12-01,C0018,Misty Gray,139,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Misty Gray لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0059,2026-06-13,C0205,Pure Hazel,129,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0096,2026-08-06,C0258,Pure Hazel,129,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0083,2026-09-14,C0124,Pure Hazel,129,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0119,2026-04-04,C0038,Pure Hazel,129,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0166,2026-08-19,C0155,Pure Hazel,129,Unexpected checkout,No,Standard,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0143,2026-08-02,C0187,Pure Hazel,129,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0095,2026-04-10,C0194,Pure Hazel,129,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0073,2026-12-13,C0163,Pure Hazel,129,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Pure Hazel لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0023,2026-09-07,C0174,Honey Brown,119,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0027,2026-05-26,C0125,Honey Brown,119,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0138,2026-01-18,C0081,Honey Brown,119,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0115,2026-11-06,C0117,Honey Brown,119,Browsing,No,Standard,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0052,2026-08-08,C0001,Honey Brown,119,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0021,2026-04-13,C0179,Honey Brown,119,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0015,2026-03-28,C0217,Honey Brown,119,Shipping cost,No,Standard,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0079,2026-04-20,C0158,Honey Brown,119,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Honey Brown لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0017,2026-05-29,C0257,Soft Black,109,Unexpected checkout,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0008,2026-10-16,C0137,Soft Black,109,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0012,2026-05-23,C0021,Soft Black,109,Unexpected checkout,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0111,2026-10-17,C0010,Soft Black,109,Browsing,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0089,2026-03-08,C0118,Soft Black,109,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0086,2026-01-07,C0068,Soft Black,109,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0067,2026-10-14,C0040,Soft Black,109,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0103,2026-01-23,C0231,Soft Black,109,Payment issue,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0132,2026-07-13,C0072,Soft Black,109,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval
+CART0169,2026-07-07,C0004,Soft Black,109,Changed mind,No,Standard,مرحباً بك في Anesthesia! اختيارك Soft Black لا يزال في سلتك. أكملي طلبك واستمتعي بإطلالة مميزة.,Reminder Draft,Pending Approval

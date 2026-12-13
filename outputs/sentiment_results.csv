@@ -1,0 +1,101 @@
+﻿review_id,review_date,customer_id,comment,sentiment,topic,predicted_sentiment
+REV001,2026-01-06,C0191,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV002,2026-01-25,C0015,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV003,2026-06-21,C0133,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV004,2026-02-13,C0057,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV005,2026-09-02,C0224,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV006,2026-03-19,C0173,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV007,2026-03-12,C0004,التوصيل تأخر علي,Negative,Shipping,Negative
+REV008,2026-05-07,C0138,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV009,2026-11-08,C0063,التوصيل تأخر علي,Negative,Shipping,Negative
+REV010,2026-07-14,C0056,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV011,2026-05-15,C0118,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV012,2026-07-08,C0049,التوصيل تأخر علي,Negative,Shipping,Negative
+REV013,2026-05-14,C0070,التوصيل تأخر علي,Negative,Shipping,Negative
+REV014,2026-01-20,C0241,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV015,2026-12-11,C0247,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV016,2026-06-11,C0211,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV017,2026-11-23,C0221,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV018,2026-07-24,C0198,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV019,2026-04-19,C0192,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV020,2026-12-11,C0183,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV021,2026-06-08,C0217,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV022,2026-05-17,C0204,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV023,2026-09-19,C0154,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV024,2026-03-20,C0197,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV025,2026-05-17,C0056,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV026,2026-04-11,C0169,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV027,2026-09-23,C0201,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV028,2026-09-04,C0081,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV029,2026-04-16,C0020,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV030,2026-02-14,C0053,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV031,2026-08-05,C0251,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV032,2026-05-20,C0085,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV033,2026-09-08,C0080,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV034,2026-10-07,C0176,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV035,2026-10-02,C0035,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV036,2026-09-17,C0014,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV037,2026-08-20,C0068,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV038,2026-08-14,C0175,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV039,2026-07-04,C0182,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV040,2026-03-30,C0174,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV041,2026-09-01,C0090,التوصيل تأخر علي,Negative,Shipping,Negative
+REV042,2026-04-10,C0011,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV043,2026-02-09,C0026,التوصيل تأخر علي,Negative,Shipping,Negative
+REV044,2026-02-25,C0115,التوصيل تأخر علي,Negative,Shipping,Negative
+REV045,2026-10-23,C0007,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV046,2026-03-27,C0186,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV047,2026-04-02,C0006,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV048,2026-04-20,C0113,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV049,2026-08-16,C0069,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV050,2026-04-20,C0209,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV051,2026-10-18,C0060,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV052,2026-10-22,C0127,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV053,2026-03-08,C0113,التوصيل تأخر علي,Negative,Shipping,Negative
+REV054,2026-11-30,C0129,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV055,2026-01-08,C0100,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV056,2026-05-10,C0050,التوصيل تأخر علي,Negative,Shipping,Negative
+REV057,2026-11-01,C0050,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV058,2026-06-12,C0189,التوصيل تأخر علي,Negative,Shipping,Negative
+REV059,2026-10-31,C0059,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV060,2026-08-16,C0131,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV061,2026-09-17,C0207,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV062,2026-05-28,C0113,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV063,2026-05-08,C0234,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV064,2026-10-18,C0094,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV065,2026-11-08,C0201,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV066,2026-02-19,C0099,التوصيل تأخر علي,Negative,Shipping,Negative
+REV067,2026-01-10,C0196,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV068,2026-03-14,C0012,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV069,2026-08-04,C0091,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV070,2026-02-24,C0211,التوصيل تأخر علي,Negative,Shipping,Negative
+REV071,2026-04-23,C0191,التوصيل تأخر علي,Negative,Shipping,Negative
+REV072,2026-01-23,C0017,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV073,2026-10-14,C0234,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV074,2026-11-28,C0113,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV075,2026-01-16,C0197,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV076,2026-04-14,C0097,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV077,2026-11-12,C0087,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV078,2026-05-16,C0079,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV079,2026-10-01,C0067,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV080,2026-10-19,C0080,التوصيل تأخر علي,Negative,Shipping,Negative
+REV081,2026-09-22,C0199,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV082,2026-05-13,C0247,اللون جميل ومريح طول اليوم,Positive,Comfort/Color,Positive
+REV083,2026-05-23,C0140,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV084,2026-03-07,C0216,التوصيل تأخر علي,Negative,Shipping,Negative
+REV085,2026-02-22,C0105,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV086,2026-03-10,C0178,احتاج شرح أكثر لاختيار اللون,Neutral,Product guidance,Neutral
+REV087,2026-09-12,C0171,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV088,2026-01-20,C0145,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV089,2026-08-07,C0243,التوصيل تأخر علي,Negative,Shipping,Negative
+REV090,2026-02-23,C0044,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV091,2026-07-02,C0111,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV092,2026-03-25,C0201,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV093,2026-07-02,C0097,واجهت مشكلة في الدفع,Negative,Checkout,Negative
+REV094,2026-11-19,C0205,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV095,2026-03-09,C0150,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV096,2026-08-01,C0187,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed
+REV097,2026-01-10,C0124,ياليت توفرون ألوان أكثر,Neutral,Product variety,Neutral
+REV098,2026-09-23,C0230,التغليف مرتب جدًا,Positive,Packaging,Positive
+REV099,2026-05-24,C0122,المقاس مناسب والتجربة ممتازة,Positive,Fit/Experience,Positive
+REV100,2026-08-22,C0001,العدسة مريحة لكن السعر مرتفع,Mixed,Price/Comfort,Mixed

@@ -1,0 +1,62 @@
+
+ANESTHESIA
+AUTOMATED BUSINESS REPORT
+========================================
+Generated: 2026-12-13 23:53
+
+1. SALES PERFORMANCE
+----------------------------------------
+Completed Orders: 576
+Total Revenue: 111,398.10 SAR
+Average Order Value: 193.40 SAR
+
+2. PRODUCT PERFORMANCE
+----------------------------------------
+ product_name  units_sold  revenue_sar
+   Soft Black         176     17767.00
+   Misty Gray         168     21538.05
+   Pure Hazel         162     19130.70
+  Olive Green         150     22101.00
+  Honey Brown         133     14684.60
+ Crystal Blue          94     14449.50
+Lens Solution          54      1727.25
+
+3. MARKETING PERFORMANCE
+----------------------------------------
+  channel  ad_spend_sar  attributed_revenue_sar  clicks  conversions  ROAS   CPA  Conversion_Rate
+   TikTok      59283.13               217195.51   42809         1607  3.66 36.89             3.75
+ Snapchat      52538.75               191923.60   52208         1538  3.65 34.16             2.95
+   Google      57375.76               168870.04   35699         1279  2.94 44.86             3.58
+Instagram      60343.27               142144.25   45432         1130  2.36 53.40             2.49
+
+4. FRAUD RISK MONITORING
+----------------------------------------
+Flagged Orders: 33
+Action: Review flagged orders manually.
+
+5. ABANDONED CART RECOVERY
+----------------------------------------
+Recovery Candidates: 90
+Action: Review and send approved reminders.
+
+6. CUSTOMER SENTIMENT
+----------------------------------------
+Sentiment  Count  Percentage
+ Positive     34        34.0
+ Negative     27        27.0
+  Neutral     21        21.0
+    Mixed     18        18.0
+
+7. BUSINESS RECOMMENDATIONS
+----------------------------------------
+- Monitor best-selling products and inventory.
+- Review marketing channels based on ROAS.
+- Prioritize abandoned cart recovery.
+- Investigate negative customer feedback.
+- Review unusual orders before fulfillment.
+
+DISCLAIMER
+----------------------------------------
+This report uses synthetic demonstration data.
+Flagged orders are not confirmed fraud.
+Model accuracy requires independent validation.

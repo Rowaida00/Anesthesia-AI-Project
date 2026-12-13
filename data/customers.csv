@@ -1,0 +1,261 @@
+﻿customer_id,gender_segment,age_group,city,customer_type
+C0001,Not specified,45+,Other,New
+C0002,Not specified,35-44,Jeddah,Returning
+C0003,Female,18-24,Riyadh,Returning
+C0004,Male,18-24,Other,Returning
+C0005,Not specified,25-34,Riyadh,New
+C0006,Male,18-24,Dammam,Returning
+C0007,Not specified,18-24,Buraydah,Returning
+C0008,Not specified,25-34,Dammam,Returning
+C0009,Male,35-44,Jeddah,Returning
+C0010,Not specified,25-34,Riyadh,Returning
+C0011,Female,25-34,Dammam,New
+C0012,Not specified,45+,Buraydah,Returning
+C0013,Male,18-24,Buraydah,New
+C0014,Female,18-24,Buraydah,Returning
+C0015,Male,45+,Buraydah,New
+C0016,Male,45+,Dammam,Returning
+C0017,Not specified,35-44,Other,Returning
+C0018,Male,35-44,Dammam,New
+C0019,Female,45+,Other,Returning
+C0020,Male,25-34,Other,Returning
+C0021,Male,45+,Other,Returning
+C0022,Female,45+,Buraydah,New
+C0023,Male,18-24,Jeddah,New
+C0024,Not specified,45+,Buraydah,Returning
+C0025,Not specified,45+,Other,New
+C0026,Female,45+,Other,Returning
+C0027,Male,35-44,Riyadh,New
+C0028,Not specified,25-34,Jeddah,New
+C0029,Male,18-24,Jeddah,Returning
+C0030,Female,25-34,Jeddah,New
+C0031,Male,18-24,Dammam,New
+C0032,Female,45+,Jeddah,New
+C0033,Female,45+,Other,New
+C0034,Male,25-34,Buraydah,Returning
+C0035,Female,25-34,Other,Returning
+C0036,Female,45+,Other,Returning
+C0037,Female,35-44,Other,New
+C0038,Male,18-24,Buraydah,Returning
+C0039,Male,45+,Jeddah,Returning
+C0040,Not specified,45+,Dammam,Returning
+C0041,Female,25-34,Riyadh,Returning
+C0042,Male,35-44,Other,Returning
+C0043,Male,45+,Other,New
+C0044,Male,25-34,Buraydah,New
+C0045,Female,35-44,Other,New
+C0046,Not specified,25-34,Dammam,Returning
+C0047,Not specified,35-44,Other,New
+C0048,Female,25-34,Buraydah,New
+C0049,Male,18-24,Riyadh,Returning
+C0050,Not specified,25-34,Buraydah,Returning
+C0051,Not specified,25-34,Jeddah,New
+C0052,Male,35-44,Riyadh,Returning
+C0053,Not specified,18-24,Buraydah,New
+C0054,Not specified,18-24,Dammam,New
+C0055,Not specified,25-34,Dammam,Returning
+C0056,Male,18-24,Other,Returning
+C0057,Female,25-34,Buraydah,Returning
+C0058,Not specified,18-24,Riyadh,New
+C0059,Not specified,25-34,Riyadh,New
+C0060,Female,18-24,Riyadh,Returning
+C0061,Not specified,45+,Riyadh,New
+C0062,Not specified,35-44,Jeddah,Returning
+C0063,Male,25-34,Riyadh,Returning
+C0064,Male,18-24,Other,Returning
+C0065,Male,25-34,Jeddah,Returning
+C0066,Not specified,35-44,Dammam,Returning
+C0067,Female,35-44,Riyadh,New
+C0068,Not specified,25-34,Dammam,Returning
+C0069,Male,18-24,Buraydah,New
+C0070,Not specified,45+,Other,Returning
+C0071,Female,35-44,Jeddah,New
+C0072,Female,25-34,Dammam,New
+C0073,Male,25-34,Buraydah,New
+C0074,Not specified,45+,Jeddah,New
+C0075,Not specified,45+,Buraydah,Returning
+C0076,Male,35-44,Dammam,New
+C0077,Female,45+,Riyadh,Returning
+C0078,Male,35-44,Jeddah,New
+C0079,Male,35-44,Riyadh,New
+C0080,Female,35-44,Dammam,Returning
+C0081,Male,25-34,Riyadh,Returning
+C0082,Female,45+,Jeddah,Returning
+C0083,Female,25-34,Riyadh,Returning
+C0084,Female,25-34,Dammam,New
+C0085,Not specified,25-34,Buraydah,New
+C0086,Female,35-44,Other,New
+C0087,Female,35-44,Dammam,New
+C0088,Male,35-44,Buraydah,Returning
+C0089,Male,25-34,Other,New
+C0090,Male,18-24,Jeddah,Returning
+C0091,Female,45+,Jeddah,Returning
+C0092,Female,25-34,Dammam,Returning
+C0093,Male,45+,Riyadh,Returning
+C0094,Female,25-34,Jeddah,New
+C0095,Not specified,25-34,Jeddah,New
+C0096,Male,25-34,Buraydah,Returning
+C0097,Not specified,35-44,Dammam,Returning
+C0098,Female,25-34,Dammam,Returning
+C0099,Male,18-24,Riyadh,Returning
+C0100,Male,25-34,Riyadh,Returning
+C0101,Male,45+,Riyadh,Returning
+C0102,Female,18-24,Riyadh,Returning
+C0103,Not specified,25-34,Riyadh,Returning
+C0104,Female,35-44,Dammam,Returning
+C0105,Female,35-44,Jeddah,Returning
+C0106,Female,45+,Jeddah,New
+C0107,Female,45+,Jeddah,New
+C0108,Female,45+,Riyadh,New
+C0109,Male,45+,Dammam,Returning
+C0110,Female,25-34,Other,New
+C0111,Male,35-44,Other,New
+C0112,Female,18-24,Buraydah,Returning
+C0113,Male,45+,Other,Returning
+C0114,Male,35-44,Dammam,Returning
+C0115,Not specified,35-44,Dammam,Returning
+C0116,Male,25-34,Jeddah,New
+C0117,Not specified,35-44,Jeddah,Returning
+C0118,Male,45+,Buraydah,Returning
+C0119,Male,18-24,Riyadh,New
+C0120,Male,25-34,Riyadh,New
+C0121,Not specified,25-34,Jeddah,Returning
+C0122,Male,18-24,Jeddah,New
+C0123,Not specified,18-24,Jeddah,New
+C0124,Male,18-24,Dammam,New
+C0125,Not specified,25-34,Other,New
+C0126,Female,25-34,Other,New
+C0127,Not specified,18-24,Other,New
+C0128,Not specified,35-44,Buraydah,New
+C0129,Not specified,35-44,Jeddah,Returning
+C0130,Female,25-34,Jeddah,Returning
+C0131,Female,45+,Jeddah,Returning
+C0132,Not specified,25-34,Other,Returning
+C0133,Female,25-34,Buraydah,New
+C0134,Not specified,18-24,Jeddah,New
+C0135,Not specified,35-44,Dammam,Returning
+C0136,Male,45+,Dammam,Returning
+C0137,Male,35-44,Riyadh,Returning
+C0138,Male,18-24,Riyadh,New
+C0139,Male,25-34,Other,New
+C0140,Male,25-34,Other,Returning
+C0141,Female,18-24,Buraydah,Returning
+C0142,Not specified,35-44,Riyadh,Returning
+C0143,Male,35-44,Jeddah,Returning
+C0144,Female,45+,Dammam,New
+C0145,Male,25-34,Other,New
+C0146,Male,25-34,Riyadh,Returning
+C0147,Female,18-24,Riyadh,New
+C0148,Male,25-34,Dammam,New
+C0149,Not specified,18-24,Other,Returning
+C0150,Not specified,18-24,Dammam,New
+C0151,Male,35-44,Other,New
+C0152,Not specified,35-44,Dammam,New
+C0153,Female,25-34,Buraydah,New
+C0154,Not specified,35-44,Jeddah,Returning
+C0155,Female,45+,Riyadh,New
+C0156,Female,25-34,Other,New
+C0157,Not specified,45+,Jeddah,New
+C0158,Male,35-44,Dammam,Returning
+C0159,Not specified,18-24,Buraydah,Returning
+C0160,Female,18-24,Riyadh,New
+C0161,Female,45+,Other,New
+C0162,Not specified,35-44,Buraydah,Returning
+C0163,Female,25-34,Jeddah,New
+C0164,Female,18-24,Jeddah,New
+C0165,Not specified,45+,Riyadh,New
+C0166,Male,45+,Dammam,New
+C0167,Not specified,45+,Buraydah,Returning
+C0168,Male,18-24,Buraydah,New
+C0169,Male,45+,Jeddah,New
+C0170,Male,45+,Jeddah,New
+C0171,Female,25-34,Buraydah,New
+C0172,Male,18-24,Buraydah,New
+C0173,Not specified,45+,Buraydah,New
+C0174,Female,25-34,Riyadh,New
+C0175,Not specified,25-34,Dammam,New
+C0176,Female,18-24,Riyadh,Returning
+C0177,Male,25-34,Other,New
+C0178,Female,35-44,Buraydah,New
+C0179,Not specified,45+,Dammam,Returning
+C0180,Female,35-44,Other,Returning
+C0181,Female,18-24,Buraydah,Returning
+C0182,Female,18-24,Other,New
+C0183,Not specified,35-44,Jeddah,New
+C0184,Male,18-24,Other,New
+C0185,Not specified,25-34,Buraydah,Returning
+C0186,Not specified,45+,Buraydah,New
+C0187,Male,25-34,Buraydah,New
+C0188,Not specified,25-34,Other,New
+C0189,Not specified,35-44,Buraydah,Returning
+C0190,Male,25-34,Jeddah,New
+C0191,Not specified,18-24,Jeddah,Returning
+C0192,Male,18-24,Riyadh,New
+C0193,Not specified,45+,Buraydah,New
+C0194,Female,45+,Dammam,New
+C0195,Not specified,25-34,Other,New
+C0196,Male,18-24,Buraydah,Returning
+C0197,Not specified,45+,Jeddah,New
+C0198,Female,25-34,Jeddah,Returning
+C0199,Male,25-34,Dammam,New
+C0200,Male,25-34,Dammam,Returning
+C0201,Female,18-24,Buraydah,Returning
+C0202,Not specified,25-34,Jeddah,Returning
+C0203,Female,35-44,Riyadh,New
+C0204,Female,25-34,Buraydah,Returning
+C0205,Not specified,18-24,Other,New
+C0206,Male,25-34,Other,Returning
+C0207,Male,25-34,Jeddah,Returning
+C0208,Not specified,18-24,Jeddah,Returning
+C0209,Female,18-24,Jeddah,New
+C0210,Male,35-44,Riyadh,New
+C0211,Female,45+,Jeddah,New
+C0212,Not specified,45+,Dammam,Returning
+C0213,Male,25-34,Jeddah,New
+C0214,Female,18-24,Other,Returning
+C0215,Not specified,18-24,Riyadh,Returning
+C0216,Male,45+,Other,New
+C0217,Female,18-24,Other,Returning
+C0218,Male,18-24,Other,Returning
+C0219,Female,45+,Dammam,Returning
+C0220,Female,25-34,Riyadh,Returning
+C0221,Female,35-44,Jeddah,Returning
+C0222,Male,35-44,Other,New
+C0223,Female,45+,Dammam,New
+C0224,Not specified,35-44,Buraydah,New
+C0225,Not specified,35-44,Jeddah,Returning
+C0226,Female,45+,Jeddah,New
+C0227,Female,18-24,Jeddah,Returning
+C0228,Not specified,35-44,Buraydah,Returning
+C0229,Male,45+,Other,Returning
+C0230,Female,25-34,Dammam,New
+C0231,Male,45+,Other,Returning
+C0232,Male,35-44,Dammam,Returning
+C0233,Not specified,35-44,Other,Returning
+C0234,Not specified,25-34,Dammam,Returning
+C0235,Male,35-44,Other,New
+C0236,Male,35-44,Dammam,Returning
+C0237,Not specified,45+,Other,New
+C0238,Not specified,25-34,Riyadh,Returning
+C0239,Not specified,45+,Jeddah,Returning
+C0240,Male,25-34,Riyadh,Returning
+C0241,Male,35-44,Jeddah,New
+C0242,Male,35-44,Other,New
+C0243,Male,35-44,Buraydah,New
+C0244,Male,18-24,Jeddah,New
+C0245,Not specified,35-44,Jeddah,New
+C0246,Not specified,25-34,Buraydah,Returning
+C0247,Male,18-24,Buraydah,New
+C0248,Male,45+,Riyadh,Returning
+C0249,Male,25-34,Other,New
+C0250,Not specified,18-24,Buraydah,New
+C0251,Female,18-24,Buraydah,Returning
+C0252,Not specified,18-24,Other,Returning
+C0253,Female,45+,Riyadh,New
+C0254,Female,45+,Jeddah,Returning
+C0255,Male,45+,Jeddah,Returning
+C0256,Female,35-44,Riyadh,Returning
+C0257,Male,45+,Buraydah,Returning
+C0258,Male,45+,Jeddah,New
+C0259,Not specified,45+,Buraydah,New
+C0260,Not specified,45+,Riyadh,Returning

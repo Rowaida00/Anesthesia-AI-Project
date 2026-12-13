@@ -1,0 +1,64 @@
+order_id,order_date,customer_id,product_name,category,quantity,unit_price_sar,discount_pct,order_value_sar,order_status,acquisition_channel,risk_reason,risk_flag
+ORD0001,2026-06-05,C0143,Honey Brown,Monthly,4,119,0,476.0,Completed,TikTok,High quantity; High order value; ,True
+ORD0016,2026-02-13,C0136,Pure Hazel,Monthly,2,129,25,193.5,Completed,Snapchat,High discount; ,True
+ORD0019,2026-04-07,C0217,Olive Green,Daily,4,159,10,572.4,Returned,TikTok,High quantity; High order value; ,True
+ORD0020,2026-06-18,C0119,Soft Black,Monthly,4,109,0,436.0,Returned,Snapchat,High quantity; ,True
+ORD0021,2026-03-30,C0183,Misty Gray,Monthly,4,139,15,472.6,Completed,Direct,High quantity; High order value; ,True
+ORD0028,2026-10-04,C0183,Lens Solution,Accessory,1,35,25,26.25,Completed,Google,High discount; ,True
+ORD0029,2026-10-25,C0004,Soft Black,Monthly,2,109,25,163.5,Completed,Snapchat,High discount; ,True
+ORD0033,2026-09-16,C0151,Pure Hazel,Monthly,4,129,15,438.6,Completed,TikTok,High quantity; ,True
+ORD0040,2026-08-25,C0158,Misty Gray,Monthly,1,139,25,104.25,Completed,Direct,High discount; ,True
+ORD0070,2026-12-08,C0163,Misty Gray,Monthly,3,139,25,312.75,Completed,Snapchat,High discount; ,True
+ORD0079,2026-10-22,C0017,Pure Hazel,Monthly,4,129,10,464.4,Completed,Direct,High quantity; High order value; ,True
+ORD0091,2026-05-16,C0136,Honey Brown,Monthly,1,119,25,89.25,Completed,Direct,High discount; ,True
+ORD0104,2026-02-04,C0085,Lens Solution,Accessory,3,35,25,78.75,Completed,TikTok,High discount; ,True
+ORD0111,2026-07-18,C0206,Misty Gray,Monthly,4,139,25,417.0,Completed,Snapchat,High quantity; High discount; ,True
+ORD0141,2026-02-20,C0237,Olive Green,Daily,4,159,0,636.0,Cancelled,Snapchat,High quantity; High order value; ,True
+ORD0156,2026-05-16,C0143,Lens Solution,Accessory,1,35,25,26.25,Completed,Google,High discount; ,True
+ORD0191,2026-08-04,C0194,Lens Solution,Accessory,1,35,25,26.25,Completed,TikTok,High discount; ,True
+ORD0202,2026-09-23,C0113,Misty Gray,Monthly,1,139,25,104.25,Returned,Snapchat,High discount; ,True
+ORD0203,2026-12-04,C0154,Misty Gray,Monthly,4,139,0,556.0,Completed,Direct,High quantity; High order value; ,True
+ORD0231,2026-02-03,C0070,Soft Black,Monthly,4,109,0,436.0,Completed,TikTok,High quantity; ,True
+ORD0236,2026-04-06,C0101,Olive Green,Daily,3,159,0,477.0,Completed,TikTok,High order value; ,True
+ORD0237,2026-09-01,C0176,Misty Gray,Monthly,4,139,15,472.6,Completed,Instagram,High quantity; High order value; ,True
+ORD0284,2026-05-29,C0213,Olive Green,Daily,1,159,25,119.25,Completed,Snapchat,High discount; ,True
+ORD0292,2026-12-06,C0250,Honey Brown,Monthly,1,119,25,89.25,Completed,TikTok,High discount; ,True
+ORD0305,2026-05-26,C0163,Pure Hazel,Monthly,1,129,25,96.75,Completed,Google,High discount; ,True
+ORD0313,2026-10-31,C0177,Olive Green,Daily,3,159,0,477.0,Completed,Snapchat,High order value; ,True
+ORD0314,2026-04-18,C0006,Pure Hazel,Monthly,2,129,25,193.5,Completed,Direct,High discount; ,True
+ORD0316,2026-04-18,C0008,Pure Hazel,Monthly,4,129,15,438.6,Completed,Direct,High quantity; ,True
+ORD0322,2026-03-08,C0166,Olive Green,Daily,3,159,0,477.0,Completed,TikTok,High order value; ,True
+ORD0323,2026-12-12,C0074,Crystal Blue,Daily,3,169,0,507.0,Completed,Snapchat,High order value; ,True
+ORD0330,2026-08-14,C0255,Crystal Blue,Daily,2,169,25,253.5,Completed,TikTok,High discount; ,True
+ORD0344,2026-10-16,C0076,Crystal Blue,Daily,1,169,25,126.75,Completed,Google,High discount; ,True
+ORD0348,2026-01-16,C0015,Misty Gray,Monthly,4,139,0,556.0,Completed,Google,High quantity; High order value; ,True
+ORD0364,2026-01-03,C0002,Soft Black,Monthly,1,109,25,81.75,Completed,Instagram,High discount; ,True
+ORD0389,2026-10-22,C0144,Pure Hazel,Monthly,4,129,15,438.6,Completed,TikTok,High quantity; ,True
+ORD0393,2026-06-28,C0060,Olive Green,Daily,3,159,0,477.0,Completed,Instagram,High order value; ,True
+ORD0404,2026-11-27,C0198,Pure Hazel,Monthly,2,129,25,193.5,Cancelled,Snapchat,High discount; ,True
+ORD0426,2026-06-12,C0102,Honey Brown,Monthly,1,119,25,89.25,Returned,Direct,High discount; ,True
+ORD0428,2026-07-07,C0073,Pure Hazel,Monthly,4,129,15,438.6,Completed,Instagram,High quantity; ,True
+ORD0436,2026-08-24,C0127,Honey Brown,Monthly,2,119,25,178.5,Completed,Google,High discount; ,True
+ORD0443,2026-12-04,C0236,Honey Brown,Monthly,4,119,10,428.4,Completed,Google,High quantity; ,True
+ORD0480,2026-07-02,C0089,Pure Hazel,Monthly,1,129,25,96.75,Completed,Snapchat,High discount; ,True
+ORD0484,2026-02-21,C0156,Crystal Blue,Daily,2,169,25,253.5,Completed,Snapchat,High discount; ,True
+ORD0492,2026-06-15,C0004,Olive Green,Daily,4,159,0,636.0,Cancelled,Snapchat,High quantity; High order value; ,True
+ORD0493,2026-03-19,C0247,Soft Black,Monthly,3,109,25,245.25,Completed,Direct,High discount; ,True
+ORD0509,2026-05-28,C0216,Olive Green,Daily,1,159,25,119.25,Completed,Direct,High discount; ,True
+ORD0517,2026-10-27,C0077,Soft Black,Monthly,2,109,25,163.5,Completed,Instagram,High discount; ,True
+ORD0520,2026-09-23,C0205,Honey Brown,Monthly,2,119,25,178.5,Completed,Instagram,High discount; ,True
+ORD0526,2026-02-09,C0113,Pure Hazel,Monthly,2,129,25,193.5,Completed,TikTok,High discount; ,True
+ORD0537,2026-01-13,C0127,Olive Green,Daily,1,159,25,119.25,Completed,Direct,High discount; ,True
+ORD0539,2026-11-04,C0227,Lens Solution,Accessory,2,35,25,52.5,Completed,Google,High discount; ,True
+ORD0557,2026-09-16,C0221,Honey Brown,Monthly,1,119,25,89.25,Completed,TikTok,High discount; ,True
+ORD0559,2026-09-09,C0005,Olive Green,Daily,1,159,25,119.25,Completed,Google,High discount; ,True
+ORD0562,2026-12-12,C0192,Soft Black,Monthly,1,109,25,81.75,Completed,Snapchat,High discount; ,True
+ORD0577,2026-04-05,C0198,Misty Gray,Monthly,3,139,25,312.75,Completed,Instagram,High discount; ,True
+ORD0582,2026-03-08,C0252,Crystal Blue,Daily,2,169,25,253.5,Completed,Snapchat,High discount; ,True
+ORD0583,2026-03-20,C0072,Olive Green,Daily,3,159,0,477.0,Completed,Google,High order value; ,True
+ORD0592,2026-03-25,C0232,Lens Solution,Accessory,1,35,25,26.25,Completed,TikTok,High discount; ,True
+ORD0596,2026-05-16,C0192,Honey Brown,Monthly,1,119,25,89.25,Completed,Snapchat,High discount; ,True
+ORD0602,2026-09-08,C0245,Olive Green,Daily,3,159,0,477.0,Completed,Instagram,High order value; ,True
+ORD0608,2026-02-07,C0075,Pure Hazel,Monthly,4,129,0,516.0,Completed,TikTok,High quantity; High order value; ,True
+ORD0636,2026-07-15,C0001,Honey Brown,Monthly,2,119,25,178.5,Completed,Snapchat,High discount; ,True
+ORD0649,2026-04-08,C0085,Soft Black,Monthly,1,109,25,81.75,Completed,Direct,High discount; ,True

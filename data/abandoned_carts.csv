@@ -1,0 +1,181 @@
+﻿cart_id,cart_date,customer_id,product_name,cart_value_sar,abandon_reason,recovered
+CART0001,2026-01-08,C0154,Misty Gray,139,Shipping cost,Yes
+CART0002,2026-07-25,C0250,Pure Hazel,387,Shipping cost,Yes
+CART0003,2026-06-21,C0237,Pure Hazel,387,Changed mind,Yes
+CART0004,2026-02-23,C0089,Honey Brown,238,Payment issue,Yes
+CART0005,2026-11-12,C0084,Pure Hazel,387,Changed mind,No
+CART0006,2026-08-03,C0079,Pure Hazel,129,Browsing,Yes
+CART0007,2026-08-01,C0083,Pure Hazel,258,Unexpected checkout,Yes
+CART0008,2026-10-16,C0137,Soft Black,109,Changed mind,No
+CART0009,2026-04-16,C0020,Crystal Blue,338,Shipping cost,Yes
+CART0010,2026-08-04,C0253,Misty Gray,139,Payment issue,No
+CART0011,2026-08-18,C0063,Olive Green,318,Browsing,No
+CART0012,2026-05-23,C0021,Soft Black,109,Unexpected checkout,No
+CART0013,2026-12-11,C0008,Pure Hazel,129,Unexpected checkout,Yes
+CART0014,2026-12-08,C0129,Misty Gray,139,Payment issue,Yes
+CART0015,2026-03-28,C0217,Honey Brown,119,Shipping cost,No
+CART0016,2026-02-11,C0127,Olive Green,477,Changed mind,No
+CART0017,2026-05-29,C0257,Soft Black,109,Unexpected checkout,No
+CART0018,2026-07-07,C0240,Olive Green,477,Browsing,No
+CART0019,2026-01-09,C0067,Misty Gray,139,Payment issue,No
+CART0020,2026-05-23,C0155,Misty Gray,417,Unexpected checkout,Yes
+CART0021,2026-04-13,C0179,Honey Brown,119,Changed mind,No
+CART0022,2026-11-16,C0103,Misty Gray,278,Changed mind,Yes
+CART0023,2026-09-07,C0174,Honey Brown,119,Shipping cost,No
+CART0024,2026-01-19,C0152,Honey Brown,119,Payment issue,Yes
+CART0025,2026-02-10,C0147,Soft Black,109,Unexpected checkout,Yes
+CART0026,2026-04-03,C0220,Misty Gray,417,Browsing,No
+CART0027,2026-05-26,C0125,Honey Brown,119,Changed mind,No
+CART0028,2026-04-29,C0259,Crystal Blue,169,Unexpected checkout,No
+CART0029,2026-03-15,C0224,Honey Brown,238,Changed mind,No
+CART0030,2026-05-08,C0242,Olive Green,318,Payment issue,No
+CART0031,2026-06-26,C0183,Pure Hazel,387,Unexpected checkout,Yes
+CART0032,2026-05-04,C0198,Misty Gray,278,Shipping cost,No
+CART0033,2026-10-22,C0018,Misty Gray,139,Changed mind,No
+CART0034,2026-02-15,C0126,Pure Hazel,129,Payment issue,Yes
+CART0035,2026-02-04,C0148,Crystal Blue,338,Payment issue,No
+CART0036,2026-10-11,C0248,Misty Gray,139,Browsing,Yes
+CART0037,2026-05-12,C0216,Pure Hazel,387,Browsing,Yes
+CART0038,2026-10-18,C0017,Pure Hazel,129,Payment issue,Yes
+CART0039,2026-04-05,C0023,Soft Black,327,Shipping cost,No
+CART0040,2026-03-09,C0201,Misty Gray,417,Shipping cost,No
+CART0041,2026-05-30,C0211,Soft Black,218,Browsing,No
+CART0042,2026-10-13,C0184,Misty Gray,139,Shipping cost,No
+CART0043,2026-01-25,C0200,Pure Hazel,258,Unexpected checkout,Yes
+CART0044,2026-07-08,C0044,Soft Black,218,Browsing,Yes
+CART0045,2026-07-14,C0008,Olive Green,318,Shipping cost,Yes
+CART0046,2026-07-03,C0058,Honey Brown,238,Shipping cost,Yes
+CART0047,2026-04-10,C0141,Pure Hazel,129,Payment issue,Yes
+CART0048,2026-08-28,C0138,Misty Gray,139,Payment issue,No
+CART0049,2026-08-04,C0120,Crystal Blue,169,Unexpected checkout,Yes
+CART0050,2026-09-10,C0122,Crystal Blue,338,Changed mind,No
+CART0051,2026-06-12,C0233,Soft Black,109,Browsing,Yes
+CART0052,2026-08-08,C0001,Honey Brown,119,Changed mind,No
+CART0053,2026-01-28,C0086,Crystal Blue,169,Unexpected checkout,Yes
+CART0054,2026-02-23,C0195,Pure Hazel,387,Changed mind,No
+CART0055,2026-08-15,C0242,Olive Green,159,Unexpected checkout,Yes
+CART0056,2026-07-08,C0175,Misty Gray,278,Browsing,No
+CART0057,2026-09-30,C0059,Misty Gray,417,Unexpected checkout,No
+CART0058,2026-02-15,C0056,Misty Gray,278,Browsing,Yes
+CART0059,2026-06-13,C0205,Pure Hazel,129,Shipping cost,No
+CART0060,2026-10-10,C0177,Misty Gray,139,Changed mind,No
+CART0061,2026-05-19,C0256,Olive Green,477,Shipping cost,Yes
+CART0062,2026-07-26,C0207,Misty Gray,139,Browsing,Yes
+CART0063,2026-07-31,C0090,Pure Hazel,387,Shipping cost,No
+CART0064,2026-02-22,C0017,Olive Green,159,Payment issue,Yes
+CART0065,2026-09-27,C0106,Honey Brown,119,Changed mind,Yes
+CART0066,2026-01-08,C0179,Misty Gray,417,Changed mind,Yes
+CART0067,2026-10-14,C0040,Soft Black,109,Payment issue,No
+CART0068,2026-11-22,C0020,Soft Black,327,Changed mind,Yes
+CART0069,2026-01-18,C0223,Soft Black,109,Unexpected checkout,Yes
+CART0070,2026-07-22,C0142,Crystal Blue,169,Browsing,Yes
+CART0071,2026-03-08,C0013,Pure Hazel,258,Browsing,No
+CART0072,2026-05-23,C0089,Honey Brown,238,Browsing,No
+CART0073,2026-12-13,C0163,Pure Hazel,129,Changed mind,No
+CART0074,2026-05-25,C0138,Honey Brown,119,Unexpected checkout,Yes
+CART0075,2026-04-15,C0209,Soft Black,109,Shipping cost,Yes
+CART0076,2026-10-07,C0253,Honey Brown,119,Changed mind,Yes
+CART0077,2026-11-04,C0203,Pure Hazel,129,Browsing,Yes
+CART0078,2026-06-28,C0217,Olive Green,318,Browsing,No
+CART0079,2026-04-20,C0158,Honey Brown,119,Payment issue,No
+CART0080,2026-04-06,C0231,Olive Green,159,Browsing,No
+CART0081,2026-12-09,C0255,Crystal Blue,507,Shipping cost,Yes
+CART0082,2026-03-28,C0110,Soft Black,109,Shipping cost,Yes
+CART0083,2026-09-14,C0124,Pure Hazel,129,Shipping cost,No
+CART0084,2026-07-25,C0034,Honey Brown,119,Shipping cost,Yes
+CART0085,2026-06-15,C0094,Olive Green,159,Shipping cost,No
+CART0086,2026-01-07,C0068,Soft Black,109,Changed mind,No
+CART0087,2026-06-17,C0158,Honey Brown,357,Browsing,Yes
+CART0088,2026-06-30,C0195,Pure Hazel,258,Unexpected checkout,No
+CART0089,2026-03-08,C0118,Soft Black,109,Changed mind,No
+CART0090,2026-04-08,C0220,Misty Gray,278,Payment issue,Yes
+CART0091,2026-02-21,C0258,Soft Black,218,Browsing,No
+CART0092,2026-07-23,C0238,Olive Green,159,Unexpected checkout,No
+CART0093,2026-08-31,C0068,Honey Brown,357,Browsing,No
+CART0094,2026-03-11,C0111,Olive Green,318,Payment issue,Yes
+CART0095,2026-04-10,C0194,Pure Hazel,129,Shipping cost,No
+CART0096,2026-08-06,C0258,Pure Hazel,129,Shipping cost,No
+CART0097,2026-08-05,C0256,Pure Hazel,387,Changed mind,No
+CART0098,2026-10-02,C0102,Pure Hazel,129,Shipping cost,Yes
+CART0099,2026-07-07,C0234,Honey Brown,238,Browsing,Yes
+CART0100,2026-09-05,C0185,Olive Green,477,Shipping cost,No
+CART0101,2026-10-02,C0145,Soft Black,327,Unexpected checkout,Yes
+CART0102,2026-01-30,C0040,Crystal Blue,169,Unexpected checkout,Yes
+CART0103,2026-01-23,C0231,Soft Black,109,Payment issue,No
+CART0104,2026-11-01,C0024,Crystal Blue,338,Unexpected checkout,Yes
+CART0105,2026-11-12,C0208,Honey Brown,357,Unexpected checkout,No
+CART0106,2026-03-22,C0235,Honey Brown,119,Payment issue,Yes
+CART0107,2026-11-01,C0216,Misty Gray,417,Shipping cost,Yes
+CART0108,2026-03-30,C0256,Misty Gray,139,Payment issue,Yes
+CART0109,2026-08-09,C0239,Crystal Blue,338,Payment issue,No
+CART0110,2026-07-21,C0128,Soft Black,218,Shipping cost,Yes
+CART0111,2026-10-17,C0010,Soft Black,109,Browsing,No
+CART0112,2026-04-05,C0011,Olive Green,159,Payment issue,No
+CART0113,2026-01-02,C0177,Olive Green,159,Shipping cost,No
+CART0114,2026-01-08,C0089,Olive Green,318,Shipping cost,Yes
+CART0115,2026-11-06,C0117,Honey Brown,119,Browsing,No
+CART0116,2026-06-12,C0134,Honey Brown,119,Shipping cost,Yes
+CART0117,2026-04-08,C0260,Misty Gray,139,Payment issue,No
+CART0118,2026-03-19,C0094,Soft Black,218,Payment issue,Yes
+CART0119,2026-04-04,C0038,Pure Hazel,129,Shipping cost,No
+CART0120,2026-07-03,C0252,Misty Gray,139,Shipping cost,No
+CART0121,2026-11-11,C0219,Misty Gray,139,Changed mind,Yes
+CART0122,2026-05-19,C0091,Crystal Blue,169,Payment issue,No
+CART0123,2026-12-10,C0215,Olive Green,318,Unexpected checkout,No
+CART0124,2026-08-27,C0008,Crystal Blue,169,Shipping cost,Yes
+CART0125,2026-12-06,C0016,Pure Hazel,129,Browsing,Yes
+CART0126,2026-06-06,C0253,Crystal Blue,338,Unexpected checkout,Yes
+CART0127,2026-01-01,C0110,Crystal Blue,507,Payment issue,Yes
+CART0128,2026-07-21,C0174,Olive Green,159,Unexpected checkout,Yes
+CART0129,2026-10-10,C0107,Honey Brown,119,Changed mind,Yes
+CART0130,2026-09-01,C0175,Olive Green,318,Payment issue,Yes
+CART0131,2026-01-06,C0046,Honey Brown,119,Payment issue,Yes
+CART0132,2026-07-13,C0072,Soft Black,109,Changed mind,No
+CART0133,2026-07-28,C0029,Soft Black,109,Shipping cost,Yes
+CART0134,2026-05-08,C0207,Olive Green,318,Shipping cost,No
+CART0135,2026-09-19,C0213,Pure Hazel,258,Changed mind,No
+CART0136,2026-03-26,C0041,Soft Black,327,Payment issue,No
+CART0137,2026-05-13,C0236,Crystal Blue,507,Shipping cost,No
+CART0138,2026-01-18,C0081,Honey Brown,119,Changed mind,No
+CART0139,2026-03-05,C0007,Misty Gray,417,Shipping cost,No
+CART0140,2026-05-23,C0243,Pure Hazel,129,Unexpected checkout,Yes
+CART0141,2026-04-21,C0005,Misty Gray,139,Changed mind,Yes
+CART0142,2026-10-09,C0045,Olive Green,159,Unexpected checkout,Yes
+CART0143,2026-08-02,C0187,Pure Hazel,129,Payment issue,No
+CART0144,2026-03-19,C0217,Pure Hazel,258,Unexpected checkout,Yes
+CART0145,2026-04-10,C0159,Pure Hazel,258,Shipping cost,Yes
+CART0146,2026-11-06,C0114,Misty Gray,278,Changed mind,Yes
+CART0147,2026-09-16,C0115,Pure Hazel,387,Unexpected checkout,No
+CART0148,2026-03-31,C0229,Crystal Blue,507,Shipping cost,Yes
+CART0149,2026-04-26,C0028,Pure Hazel,129,Changed mind,Yes
+CART0150,2026-08-22,C0123,Pure Hazel,258,Unexpected checkout,Yes
+CART0151,2026-03-23,C0146,Soft Black,218,Shipping cost,Yes
+CART0152,2026-01-10,C0254,Crystal Blue,507,Shipping cost,No
+CART0153,2026-12-12,C0259,Honey Brown,119,Browsing,Yes
+CART0154,2026-04-28,C0113,Pure Hazel,129,Payment issue,Yes
+CART0155,2026-03-12,C0096,Honey Brown,238,Payment issue,No
+CART0156,2026-05-05,C0166,Misty Gray,278,Browsing,Yes
+CART0157,2026-09-28,C0095,Misty Gray,278,Payment issue,Yes
+CART0158,2026-01-24,C0239,Olive Green,318,Browsing,No
+CART0159,2026-10-07,C0063,Misty Gray,139,Shipping cost,No
+CART0160,2026-01-30,C0139,Misty Gray,278,Changed mind,Yes
+CART0161,2026-03-18,C0013,Misty Gray,139,Unexpected checkout,No
+CART0162,2026-10-07,C0176,Crystal Blue,169,Shipping cost,Yes
+CART0163,2026-05-06,C0022,Olive Green,477,Changed mind,Yes
+CART0164,2026-11-08,C0189,Honey Brown,238,Browsing,No
+CART0165,2026-12-01,C0018,Misty Gray,139,Shipping cost,No
+CART0166,2026-08-19,C0155,Pure Hazel,129,Unexpected checkout,No
+CART0167,2026-01-25,C0142,Soft Black,327,Payment issue,No
+CART0168,2026-10-31,C0245,Misty Gray,139,Payment issue,No
+CART0169,2026-07-07,C0004,Soft Black,109,Changed mind,No
+CART0170,2026-03-14,C0138,Soft Black,109,Payment issue,Yes
+CART0171,2026-02-19,C0230,Pure Hazel,258,Payment issue,No
+CART0172,2026-04-16,C0117,Crystal Blue,169,Unexpected checkout,No
+CART0173,2026-08-08,C0006,Misty Gray,278,Unexpected checkout,Yes
+CART0174,2026-02-06,C0186,Soft Black,218,Shipping cost,No
+CART0175,2026-01-08,C0112,Soft Black,109,Unexpected checkout,Yes
+CART0176,2026-11-25,C0254,Pure Hazel,387,Unexpected checkout,Yes
+CART0177,2026-05-09,C0009,Honey Brown,119,Browsing,Yes
+CART0178,2026-07-21,C0172,Misty Gray,278,Browsing,No
+CART0179,2026-08-20,C0086,Crystal Blue,169,Shipping cost,No
+CART0180,2026-07-05,C0111,Misty Gray,139,Changed mind,No
