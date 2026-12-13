@@ -1,67 +1,137 @@
-# Anesthesia AI – Starter Project
+# Anesthesia | AI Business Solutions
 
-## Important
-All records in `data/` are synthetic sample data created for a skills assessment. They are not real Anesthesia customer or sales records. Do not present sample metrics as actual business performance.
+## Project Overview
+A practical AI and business analytics project designed to support e-commerce decision-making, marketing optimization, customer experience, and operational efficiency.
 
-## Folder structure
-- `data/`: CSV files for Power BI and Python.
-- `src/analyze.py`: prototype that calculates KPIs, product performance, a simple demand baseline, campaign metrics, abandoned-cart candidates, and rule-based suspicious-order flags.
-- `outputs/`: generated after running the script.
+## Project Features
+- Interactive Power BI Dashboard
+- Sales Analysis and Forecasting
+- Machine Learning for Anomaly Detection
+- Customer Segmentation
+- Marketing Campaign Performance Analysis
+- Arabic Sentiment Analysis
+- Abandoned Cart Recovery Automation
+- Automated Business Reporting
 
-## 1) Run the Python prototype
-Install Python 3.10+ then in Terminal / VS Code:
+## Demonstration Results
+| Metric | Result |
+|---|---:|
+| Total Sales | 111,398.10 SAR |
+| Completed Orders | 576 |
+| Average Order Value | 193.40 SAR |
+| Orders Flagged for Review | 33 |
+| Cart Recovery Candidates | 90 |
+| Potential Cart Value | 20,489 SAR |
+| Customer Reviews Analyzed | 100 |
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Microsoft Power BI
+- Microsoft Excel
+- Visual Studio Code
+- GitHub
+
+## Project Structure
+- `data/`: Synthetic datasets
+- `src/`: Python scripts
+- `outputs/`: Generated analytical results and reports
+
+## How to Run
+Install dependencies:
 ```bash
 python -m pip install pandas scikit-learn
+```
+Run the scripts from the project root:
+```bash
 python src/analyze.py
+python src/fraud_detection.py
+python src/cart_automation.py
+python src/ai_marketing.py
+python src/sentiment_analysis.py
+python src/automated_report.py
 ```
-The current prototype uses pandas; scikit-learn is listed for future model extensions. The demand estimate is a simple moving-average baseline, not a validated predictive model. The suspicious-order logic is rule-based and only flags records for human review.
 
-## 2) Build the Power BI dashboard
-1. Open Power BI Desktop.
-2. Home > Get data > Text/CSV.
-3. Import `orders.csv`, `products.csv`, `customers.csv`, `campaigns.csv`, `abandoned_carts.csv`, and `reviews.csv`.
-4. In Power Query, check data types: dates as Date, quantities/clicks/conversions as Whole Number, prices/spend/revenue as Decimal Number.
-5. Create relationships:
-   - `customers[customer_id]` 1-to-many `orders[customer_id]`
-   - `products[product_name]` 1-to-many `orders[product_name]`
-   If Power BI warns about duplicates in products, ensure product_name is unique.
-6. Create these measures in Modeling > New measure:
-```DAX
-Total Sales = CALCULATE(SUM(orders[order_value_sar]), orders[order_status] = "Completed")
-Completed Orders = CALCULATE(DISTINCTCOUNT(orders[order_id]), orders[order_status] = "Completed")
-Units Sold = CALCULATE(SUM(orders[quantity]), orders[order_status] = "Completed")
-Average Order Value = DIVIDE([Total Sales], [Completed Orders])
-Unique Customers = DISTINCTCOUNT(orders[customer_id])
-Ad Spend = SUM(campaigns[ad_spend_sar])
-Attributed Revenue = SUM(campaigns[attributed_revenue_sar])
-ROAS = DIVIDE([Attributed Revenue], [Ad Spend])
-Abandoned Carts = COUNTROWS(abandoned_carts)
-Cart Recovery Rate = DIVIDE(CALCULATE(COUNTROWS(abandoned_carts), abandoned_carts[recovered] = "Yes"), [Abandoned Carts])
+## Expected Business Impact
+- Support data-driven decisions
+- Improve marketing efficiency
+- Identify unusual orders for human review
+- Support abandoned cart recovery
+- Understand customer feedback
+- Reduce manual reporting effort
+
+## Limitations
+All results are based on synthetic demonstration data, not actual Anesthesia business records. Flagged orders are not confirmed fraud. Model accuracy requires independent validation. Cart reminders are generated as drafts and are not sent automatically. Expected business benefits have not yet been measured in production.
+
+## Developed by
+Rowaida Khaled
+Artificial Intelligence Diploma Student# Anesthesia | AI Business Solutions
+
+## Project Overview
+A practical AI and business analytics project designed to support e-commerce decision-making, marketing optimization, customer experience, and operational efficiency.
+
+## Project Features
+- Interactive Power BI Dashboard
+- Sales Analysis and Forecasting
+- Machine Learning for Anomaly Detection
+- Customer Segmentation
+- Marketing Campaign Performance Analysis
+- Arabic Sentiment Analysis
+- Abandoned Cart Recovery Automation
+- Automated Business Reporting
+
+## Demonstration Results
+| Metric | Result |
+|---|---:|
+| Total Sales | 111,398.10 SAR |
+| Completed Orders | 576 |
+| Average Order Value | 193.40 SAR |
+| Orders Flagged for Review | 33 |
+| Cart Recovery Candidates | 90 |
+| Potential Cart Value | 20,489 SAR |
+| Customer Reviews Analyzed | 100 |
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Microsoft Power BI
+- Microsoft Excel
+- Visual Studio Code
+- GitHub
+
+## Project Structure
+- `data/`: Synthetic datasets
+- `src/`: Python scripts
+- `outputs/`: Generated analytical results and reports
+
+## How to Run
+Install dependencies:
+```bash
+python -m pip install pandas scikit-learn
 ```
-7. Suggested visuals:
-   - Cards: Total Sales, Completed Orders, Average Order Value, Unique Customers.
-   - Line chart: order_date by month vs Total Sales.
-   - Bar chart: product_name vs Units Sold.
-   - Donut: acquisition_channel by Completed Orders.
-   - Bar chart: campaign channel vs ROAS.
-   - Card or gauge: Cart Recovery Rate.
-   - Slicers: order_date, category, acquisition_channel, city.
-8. Add a text box: “Synthetic demonstration data – not actual store data”.
-9. Save as `Anesthesia_Dashboard.pbix`.
+Run the scripts from the project root:
+```bash
+python src/analyze.py
+python src/fraud_detection.py
+python src/cart_automation.py
+python src/ai_marketing.py
+python src/sentiment_analysis.py
+python src/automated_report.py
+```
 
-## 3) Suggested report structure
-1. Executive summary.
-2. Scope and data limitations.
-3. Website review and UX opportunities.
-4. Data analysis plan and KPIs.
-5. AI marketing opportunities.
-6. Automation proposal: abandoned-cart recovery.
-7. Python prototype and fraud-risk rules.
-8. Expected business impact and measurement plan.
-9. Risks, privacy, and next steps.
+## Expected Business Impact
+- Support data-driven decisions
+- Improve marketing efficiency
+- Identify unusual orders for human review
+- Support abandoned cart recovery
+- Understand customer feedback
+- Reduce manual reporting effort
 
-## 4) GitHub
-1. Create a new repository named `anesthesia-ai-analytics-demo`.
-2. Upload `data/`, `src/`, and this README.
-3. Do not upload any real customer data, phone numbers, emails, passwords, API keys, or private company information.
-4. Add a short repository description: “Synthetic-data prototype for e-commerce analytics, marketing automation and risk flagging.”
+## Limitations
+All results are based on synthetic demonstration data, not actual Anesthesia business records. Flagged orders are not confirmed fraud. Model accuracy requires independent validation. Cart reminders are generated as drafts and are not sent automatically. Expected business benefits have not yet been measured in production.
+
+## Developed by
+Rowaida Khaled
+Artificial Intelligence Diploma Student
